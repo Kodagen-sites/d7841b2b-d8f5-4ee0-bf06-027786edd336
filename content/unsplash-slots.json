@@ -1,0 +1,6 @@
+[
+  { "slot": "section-about",    "keyword": "minimal workspace desk",        "orientation": "landscape" },
+  { "slot": "section-showcase", "keyword": "abstract black and white paper texture", "orientation": "landscape" },
+  { "slot": "section-cta",      "keyword": "soft grayscale gradient minimal", "orientation": "landscape" },
+  { "slot": "og-image",         "keyword": "minimal monochrome abstract light", "orientation": "landscape", "w": 1200, "h": 630 }
+]

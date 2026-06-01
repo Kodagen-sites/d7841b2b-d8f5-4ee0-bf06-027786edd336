@@ -1,0 +1,10 @@
+
+> recall-ai@0.1.0 gen:unsplash
+> tsx scripts/resolve-unsplash.ts
+
+[unsplash] resolving 4 slot(s) via https://kodagen.com/api/asset/unsplash
+  ✓ section-showcase → LHiYkrRC77M (photo by Pixelbuddha Studio)
+  ✓ section-cta → bFcU_GoXOM4 (photo by - Kenny)
+  ✓ og-image → 9_MnRTW5KBM (photo by Adriel Canché)
+  ✓ section-about → nvzvOPQW0gc (photo by Bench Accounting)
+[unsplash] done — 4 resolved, 0 skipped (already in manifest), 0 failed.

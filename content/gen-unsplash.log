@@ -1,0 +1,10 @@
+
+> recall-ai@0.1.0 gen:unsplash
+> tsx scripts/resolve-unsplash.ts
+
+[unsplash] resolving 4 slot(s) via https://kodagen.com/api/asset/unsplash
+  ✓ og-image → 9_MnRTW5KBM (photo by Adriel Canché)
+  ✗ section-about: HTTP 404: {"error":"no unsplash results for query","query":"minimal monochrome desk notebook workspace"}
+  ✓ section-cta → bFcU_GoXOM4 (photo by - Kenny)
+  ✓ section-showcase → LHiYkrRC77M (photo by Pixelbuddha Studio)
+[unsplash] done — 3 resolved, 0 skipped (already in manifest), 1 failed.

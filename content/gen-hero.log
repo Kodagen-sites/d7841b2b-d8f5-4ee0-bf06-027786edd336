@@ -1,0 +1,56 @@
+
+> recall-ai@0.1.0 gen:images
+> tsx scripts/generate-images.ts
+
+
+🎨 Image Generation (platform client → Vertex/Gemini)
+   Concurrency: 4
+
+Found 2; 0 already in manifest; 2 to generate.
+
+✓ [1/2] scene-1/start  $0.13
+✓ [2/2] scene-1/end  $0.13
+
+Done. Generated 2, skipped 0, failed 0.
+Spend: $0.26
+
+> recall-ai@0.1.0 gen:videos
+> tsx scripts/generate-videos.ts
+
+
+🎬 Video Generation (platform client → Vertex/Veo)
+
+Found 1 scene (concurrency=3)
+
+→ scene-1 queued (vertex/veo-3.1-generate-001)
+  polling.........
+✓ scene-1  $1.45
+  ↓ raw/scene-1.mp4 (2372 KB)
+---
+Generated 1, skipped 0, failed 0.
+Spend: $1.45
+
+> recall-ai@0.1.0 gen:stitch
+> bash scripts/stitch-scenes.sh
+
+→ Stitching 1 scenes into raw/final.mp4
+✓ Wrote raw/final.mp4 (duration: 8.000000s)
+
+> recall-ai@0.1.0 gen:frames
+> bash scripts/extract-frames.sh raw/final.mp4 && tsx scripts/upload-frames.ts
+
+→ Extracting at 24fps, width 1920px from raw/final.mp4
+[swscaler @ 0x5568c940d6c0] [swscaler @ 0x5568c941a680] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0x5568c940d6c0] [swscaler @ 0x5568c9474c40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0x5568c940d6c0] [swscaler @ 0x5568c94d1ac0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0x5568c940d6c0] [swscaler @ 0x5568c952e740] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0x5568c940d6c0] [swscaler @ 0x5568c958b3c0] deprecated pixel format used, make sure you did set range correctly
+✓ Wrote 192 frames to public/frames
+✓ Wrote content/frames-manifest.json
+✓ Total size: 12M
+⤴  Uploading 192 frames to Storage (scene-1/) at concurrency 8...
+   50/192
+   100/192
+   150/192
+✓ Uploaded 192/192 frames
+✓ Manifest updated: frameDir=https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/d7841b2b-d8f5-4ee0-bf06-027786edd336/frames/scene-1
